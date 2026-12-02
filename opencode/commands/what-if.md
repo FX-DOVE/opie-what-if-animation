@@ -1,6 +1,6 @@
 ---
-description: Make a What If episode with the what-if-animation skill
+description: Make a What If episode with the Opie What-If Animation skill by FX Dove Enterprise
 ---
-Load the what-if-animation skill and follow it.
+Load the opie-what-if-animation skill and follow it.
 
 $ARGUMENTS

@@ -1,4 +1,4 @@
-"""Shared helpers for the What If animation scripts: paths, the API key, credits, cues, audio files.
+"""Shared helpers for the Opie What-If Animation scripts (FX Dove Enterprise): paths, the API key, credits, cues, audio files.
 
 Every script runs from the studio folder (the copy of studio/ where you ran npm install) and takes the episode slug:
     python <skill>/scripts/plan.py copy-paste

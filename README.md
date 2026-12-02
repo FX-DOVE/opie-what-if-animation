@@ -1,11 +1,17 @@
-# What If animation: a free skill for Claude Code and OpenCode
+# Opie What-If Animation: a free skill for Claude Code and OpenCode
+
+**By FX Dove Enterprise (FX-DOVE) — Opie Chisom Samuel.**
 
 Type one line, "What if you could rewind 10 seconds?", and get a finished 15-25 second animated episode in the
 dusk-lit stick-figure style of the "What If" channels that took off on YouTube in October 2026.
 
 Every frame is drawn in code: the AI writes the scenes as SVG and Remotion renders them. The voice and the sound
 effects come from ElevenLabs. No image model, no video model, no drawing. It runs in Claude Code, or for free in
-OpenCode with a free model. Made by [FreshStack](https://freshstack.ai).
+OpenCode with a free model.
+
+This is the Opie edition, maintained by FX Dove Enterprise. The hero is Pip in his royal-blue hoodie — the FX Dove
+brand look. The engine, the pipeline and the two example episodes work exactly as designed: one topic line in, a
+finished episode out.
 
 ## What it does
 
@@ -31,7 +37,7 @@ shot, so there is nothing to drift.
 - An [ElevenLabs](https://elevenlabs.io) API key in your environment or a `.env` file as `ELEVENLABS_API_KEY`.
   The copy-paste episode cost 152 credits: 78 for the voice and 74 for 12 new sound effects. It reused 9 clips from
   the starter library that ships in `studio/library/sfx/`, and every clip you generate joins it for the next
-  episode. Later runs cost 170 to 242 credits. ElevenLabs' free plan (10,000 credits a month when we checked, in
+  episode. Later runs cost 170 to 242 credits. ElevenLabs' free plan (10,000 credits a month, checked in
   October 2026) covers about 40 episodes, but it's for non-commercial use and asks you to credit ElevenLabs, so
   check its terms before you monetise.
 
@@ -40,9 +46,9 @@ shot, so there is nothing to drift.
 Clone it into your skills folder, then set up the studio once:
 
 ```bash
-git clone https://github.com/kelano86/what-if-animation ~/.claude/skills/what-if-animation
-cp -r ~/.claude/skills/what-if-animation/studio ./what-if-studio
-cd what-if-studio && npm install
+git clone https://github.com/FX-DOVE/opie-what-if-animation ~/.claude/skills/opie-what-if-animation
+cp -r ~/.claude/skills/opie-what-if-animation/studio ./opie-what-if-studio
+cd opie-what-if-studio && npm install
 ```
 
 Then, in Claude Code, from that folder:
@@ -69,18 +75,18 @@ ElevenLabs credits).
    Windows (PowerShell):
 
    ```powershell
-   mkdir what-if; cd what-if
-   git clone https://github.com/kelano86/what-if-animation .claude/skills/what-if-animation
+   mkdir opie-what-if; cd opie-what-if
+   git clone https://github.com/FX-DOVE/opie-what-if-animation .claude/skills/opie-what-if-animation
    mkdir .opencode/commands
-   copy .claude/skills/what-if-animation/opencode/commands/what-if.md .opencode/commands/
+   copy .claude/skills/opie-what-if-animation/opencode/commands/what-if.md .opencode/commands/
    ```
 
    Mac or Linux:
 
    ```bash
-   mkdir what-if && cd what-if
-   git clone https://github.com/kelano86/what-if-animation .claude/skills/what-if-animation
-   mkdir -p .opencode/commands && cp .claude/skills/what-if-animation/opencode/commands/what-if.md .opencode/commands/
+   mkdir opie-what-if && cd opie-what-if
+   git clone https://github.com/FX-DOVE/opie-what-if-animation .claude/skills/opie-what-if-animation
+   mkdir -p .opencode/commands && cp .claude/skills/opie-what-if-animation/opencode/commands/what-if.md .opencode/commands/
    ```
 
    No git? Download the ZIP from GitHub and unzip it into `.claude/skills/` (the folder's name doesn't matter), then
@@ -90,7 +96,7 @@ ElevenLabs credits).
    Open in Terminal), then type `opencode`. Started anywhere else, it won't find the skill or the command.
 5. Type `/models`, choose GLM-5.3-Flash Free, and press Ctrl+T until the reasoning level reads high.
 6. Type `/what-if What if you could pause everyone but you?` and leave it running. The first run copies the studio
-   into `what-if-studio/` and installs it, which adds a few minutes.
+   into `opie-what-if-studio/` and installs it, which adds a few minutes.
 
 Tips for the free model:
 
@@ -105,9 +111,18 @@ Tips for the free model:
 |---|---|
 | `SKILL.md` | The pipeline the AI follows |
 | `references/` | The formula, the measured look and checklists, the building-block catalogue, sound, traps |
-| `studio/` | The Remotion project: the engine (rig, sets, light, UI, the episode engine) and two example episodes |
+| `studio/` | The Opie What-If studio: the Remotion project with the engine (rig, sets, light, UI, the episode engine) and two example episodes |
 | `scripts/` | voice, plan, stills, board, sfx, mixcheck, motiongrid, master |
 | `opencode/commands/what-if.md` | The `/what-if` command for OpenCode |
+
+## The Opie edition
+
+- **Pip wears the FX Dove brand look:** royal-blue hoodie (`#15548A`, shade `#124775`) with mustard drawstrings,
+  set as look B (`pipHood`) in `studio/src/engine/rig.tsx`. His face — the part that does the acting — is unchanged.
+- **Renamed throughout:** the skill is `opie-what-if-animation`, the studio package is `opie-what-if-studio`, and
+  every install path in these docs points at this repository.
+- **Functionality is unchanged:** the same seven-beat formula, the same storyboard-before-animation pipeline, the
+  same scripts, engine and example episodes (`Rewind`, `CopyPaste`), mastered to -14 LUFS.
 
 ## The rules it follows
 
@@ -130,4 +145,9 @@ Tips for the free model:
   larger companies need a Remotion company licence.
 - Voices and sound effects are generated by your ElevenLabs account under its terms. The example episodes' audio
   and the starter clips in `studio/library/sfx/` were generated on a paid plan.
-- The code is free to use, change and share.
+- The code is free to use, change and share under the MIT License — see `LICENSE` and `NOTICE.md`.
+
+---
+
+Opie What-If Animation is maintained by **FX Dove Enterprise (FX-DOVE)** — Opie Chisom Samuel.
+Repository: https://github.com/FX-DOVE/opie-what-if-animation

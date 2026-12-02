@@ -1,4 +1,4 @@
-// The studio's settings. Every episode renders at this size and frame rate.
+// Opie What-If Animation studio settings (FX Dove Enterprise). Every episode renders at this size and frame rate.
 export const STUDIO = {
   fps: 30,
   width: 1920,

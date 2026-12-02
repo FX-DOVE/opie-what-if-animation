@@ -1,8 +1,8 @@
 {
-  "name": "what-if-studio",
+  "name": "opie-what-if-studio",
   "version": "1.0.0",
   "private": true,
-  "description": "What If animation studio: one topic line in, a finished 15-25 s episode out. Every frame is SVG drawn in code (Remotion).",
+  "description": "Opie What-If Animation studio by FX Dove Enterprise: one topic line in, a finished 15-25 s episode out. Every frame is SVG drawn in code (Remotion).",
   "scripts": {
     "studio": "remotion studio src/index.ts --port 3430",
     "typecheck": "tsc --noEmit"
@@ -20,5 +20,12 @@
   "devDependencies": {
     "@types/react": "19.0.0",
     "typescript": "5.8.2"
+  },
+  "author": "FX Dove Enterprise (FX-DOVE)",
+  "license": "MIT",
+  "homepage": "https://github.com/FX-DOVE/opie-what-if-animation",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FX-DOVE/opie-what-if-animation.git"
   }
 }

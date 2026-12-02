@@ -35,8 +35,9 @@ export type CastName = 'pip' | 'pipHood' | 'pipInk' | 'mo' | 'sis' | 'mom' | 'su
 export const LOOKS: Record<CastName, Look> = {
   // A: Pip as built
   pip: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: C.jacket, jacketShade: C.jacketShade, accent: C.jacketShade, limb: C.limb, line: C.ink, shoe: C.shoe, face: C.ink, hair: C.ink },
-  // B: Pip in a dark hoodie with mustard drawstrings: the body goes dark and catches the rim light, the head stays the brightest thing
-  pipHood: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: '#2E2B3D', jacketShade: '#24212F', accent: C.jacket, limb: '#2E2B3D', line: '#121019', shoe: C.shoe, face: C.ink, hair: C.ink, extra: 'hood' },
+  // B: Pip in the FX Dove brand look — a royal-blue hoodie (#15548A, shade #124775) with mustard drawstrings:
+  // the body carries the brand colour and catches the rim light, the head stays the brightest thing
+  pipHood: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: '#15548A', jacketShade: '#124775', accent: C.jacket, limb: '#124775', line: '#121019', shoe: C.shoe, face: C.ink, hair: C.ink, extra: 'hood' },
   // C: a dark head with light features, the genre's high-contrast convention, in Pip's mustard
   pipInk: { skin: '#26232F', skinShade: '#1C1A24', hand: '#26232F', jacket: C.jacket, jacketShade: C.jacketShade, accent: C.jacketShade, limb: '#26232F', line: '#121019', shoe: C.shoe, face: '#F6EFE3', hair: '#26232F' },
   // Mo, Pip's friend: a second recurring character with his own costume (curly hair, headphones round his neck)

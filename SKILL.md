@@ -1,9 +1,11 @@
 ---
-name: what-if-animation
-description: Make a "What If" animated episode from one topic line ("What if you could rewind 10 seconds?"), in the dusk-lit stick-figure style of the What If channels that broke out on YouTube in October 2026. Writes the script on the seven-beat What If formula, voices it with ElevenLabs, lays out a shot list at the genre's pace, renders a storyboard of stills and self-checks it before animating, animates every frame in code (Remotion and SVG, with an original cast on one rig, rooms in perspective and light from lamps and windows), generates and syncs the sound, and masters a finished 15-25 s episode to -14 LUFS. Use when someone asks for a What If episode, animation or cartoon, "make a what if video about X", a stick-figure explainer in this style, or to run the free What If skill.
+name: opie-what-if-animation
+description: Make a "What If" animated episode from one topic line ("What if you could rewind 10 seconds?"), in the dusk-lit stick-figure style of the What If channels that broke out on YouTube in October 2026. Writes the script on the seven-beat What If formula, voices it with ElevenLabs, lays out a shot list at the genre's pace, renders a storyboard of stills and self-checks it before animating, animates every frame in code (Remotion and SVG, with an original cast on one rig, rooms in perspective and light from lamps and windows), generates and syncs the sound, and masters a finished 15-25 s episode to -14 LUFS. Use when someone asks for a What If episode, animation or cartoon, "make a what if video about X", a stick-figure explainer in this style, or to run the free Opie What-If Animation skill by FX Dove Enterprise.
 ---
 
-# What If animation
+# Opie What-If Animation
+
+Maintained by FX Dove Enterprise (FX-DOVE) — Opie Chisom Samuel. Pip, the hero, wears the FX Dove brand look: a royal-blue hoodie with mustard drawstrings (look B, `pipHood`).
 
 One topic line in, a finished 15-25 second episode out. Every frame is SVG that Claude writes (rendered by
 Remotion); the voice and the sound come from ElevenLabs. Two examples ship in `studio/src/episodes/`, both ready to
@@ -43,7 +45,7 @@ schematic for the science beat, a cliffhanger blackout). Read the one closest to
 Needs Node 18+, ffmpeg and ffprobe on the PATH, Python 3.9+ with `numpy` and `Pillow`, and an ElevenLabs key.
 
 ```bash
-cp -r <skill>/studio ./what-if-studio && cd what-if-studio && npm install
+cp -r <skill>/studio ./opie-what-if-studio && cd opie-what-if-studio && npm install
 ```
 
 Everything below runs from that studio folder; `<skill>` is this skill's folder. To work offline or in your own
